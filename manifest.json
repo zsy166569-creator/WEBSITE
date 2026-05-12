@@ -1,0 +1,10 @@
+{
+  "id": "pdf-annotator-plus",
+  "name": "PDF Annotator Plus",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "为 Obsidian 增强 PDF 批注：多彩高亮、侧边批注卡片、连接线、批注搜索。",
+  "author": "zsy166569-creator",
+  "authorUrl": "https://github.com/zsy166569-creator",
+  "isDesktopOnly": false
+}
